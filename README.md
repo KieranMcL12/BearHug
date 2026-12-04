@@ -27,6 +27,7 @@ My girlfriend and I found ourselves doing synchronized "air hugs" over FaceTimeâ
 
 ## ðŸ”® Future Plans & Vision
 
+> [!NOTE]
 > **Note:** Remember, this is only a one-man team at the moment, so updates will be slow, and future plans and visions may be yeeeaarrs down the line, or maybe even never. I just wanted to share a few ideas that I had for developments in the future.
 
 While **BearHug** is starting out as a web app, the dream is to grow it into something you can carry with you and actually feel:
@@ -50,5 +51,7 @@ While **BearHug** is starting out as a web app, the dream is to grow it into som
 To run **BearHug** locally on your machine:
 
 1. **Clone the repository**
+
    ```bash
    git clone [https://github.com/KieranMcL12/BearHug.git](https://github.com/KieranMcL12/BearHug.git)
+   ```
